@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fishing - Sentient Wiki</title>
+<meta name="description" content="Fishing catches food from the shore. A net works the shallows, a rod the rivers, and a harpoon the deep water.">
+<link rel="icon" href="../img/items/iron_sword.png">
+<link rel="stylesheet" href="../wiki.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Sentient <span>Wiki</span></a>
+<form class="search" role="search" onsubmit="return false"><input id="q" type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off"><ul id="hits" hidden></ul></form>
+<nav aria-label="Main"><a href="../items/index.html">Items</a><a href="../equipment.html">Equipment</a><a href="../npcs/index.html">Monsters</a><a href="../quests/index.html">Quests</a><a href="../skills/index.html" class=on>Skills</a><a href="../places/index.html">Places</a><a href="../shops/index.html">Shops</a><a href="../map.html">Map</a><a href="../guides/index.html">Guides</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<h1><img src="../img/skills/fishing.svg" alt="" width=36 height=36> Fishing</h1>
+<p class=lead>Fishing catches food from the shore. A net works the shallows, a rod the rivers, and a harpoon the deep water.</p>
+<p>Fishing spots move along the shore every few minutes, so they aren't on the map. Look for ripples on any wide water; cinderfin only swim off the shores of the wastelands.</p>
+<h2 id="gathering">Gathering</h2>
+<div class=scroll><table class=sort><thead><tr><th>Level</th><th>Gives</th><th>From</th><th>Tool</th><th>Xp</th><th>Success at level</th><th>Where</th></tr></thead><tbody>
+<tr><td class=num>1</td><td><a class=item href="../items/raw_perch.html"><img class=ico src="../img/items/raw_perch.png" alt="" width=24 height=24 loading=lazy>Raw perch</a></td><td>Fishing spot</td><td><a class=item href="../items/fishing_net.html"><img class=ico src="../img/items/fishing_net.png" alt="" width=24 height=24 loading=lazy>Fishing net</a> or better</td><td class=num>10</td><td data-v="0.25">25% a tick</td><td>Along the shore</td></tr>
+<tr><td class=num>7</td><td><a class=item href="../items/raw_bream.html"><img class=ico src="../img/items/raw_bream.png" alt="" width=24 height=24 loading=lazy>Raw bream</a></td><td>Fishing spot</td><td><a class=item href="../items/fishing_rod.html"><img class=ico src="../img/items/fishing_rod.png" alt="" width=24 height=24 loading=lazy>Fishing rod</a> or better</td><td class=num>25</td><td data-v="0.25">25% a tick</td><td>Along the shore</td></tr>
+<tr><td class=num>15</td><td><a class=item href="../items/raw_trout.html"><img class=ico src="../img/items/raw_trout.png" alt="" width=24 height=24 loading=lazy>Raw trout</a></td><td>Fishing spot</td><td><a class=item href="../items/fishing_rod.html"><img class=ico src="../img/items/fishing_rod.png" alt="" width=24 height=24 loading=lazy>Fishing rod</a> or better</td><td class=num>50</td><td data-v="0.25">25% a tick</td><td>Along the shore</td></tr>
+<tr><td class=num>35</td><td><a class=item href="../items/raw_sturgeon.html"><img class=ico src="../img/items/raw_sturgeon.png" alt="" width=24 height=24 loading=lazy>Raw sturgeon</a></td><td>Fishing spot</td><td><a class=item href="../items/harpoon.html"><img class=ico src="../img/items/harpoon.png" alt="" width=24 height=24 loading=lazy>Harpoon</a></td><td class=num>90</td><td data-v="0.25">25% a tick</td><td>Along the shore</td></tr>
+<tr><td class=num>65</td><td><a class=item href="../items/raw_cinderfin.html"><img class=ico src="../img/items/raw_cinderfin.png" alt="" width=24 height=24 loading=lazy>Raw cinderfin</a></td><td>Fishing spot</td><td><a class=item href="../items/harpoon.html"><img class=ico src="../img/items/harpoon.png" alt="" width=24 height=24 loading=lazy>Harpoon</a></td><td class=num>105</td><td data-v="0.25">25% a tick</td><td>Along the shore</td></tr>
+</tbody></table></div>
+
+
+<h2 id="tools">Tools</h2>
+<div class=scroll><table class=sort><thead><tr><th>Tool</th><th>Level</th><th>Speed</th></tr></thead><tbody>
+<tr><td><a class=item href="../items/fishing_net.html"><img class=ico src="../img/items/fishing_net.png" alt="" width=24 height=24 loading=lazy>Fishing net</a></td><td class=num>1</td><td>Decides what you can catch</td></tr>
+<tr><td><a class=item href="../items/fishing_rod.html"><img class=ico src="../img/items/fishing_rod.png" alt="" width=24 height=24 loading=lazy>Fishing rod</a></td><td class=num>7</td><td>Decides what you can catch</td></tr>
+<tr><td><a class=item href="../items/harpoon.html"><img class=ico src="../img/items/harpoon.png" alt="" width=24 height=24 loading=lazy>Harpoon</a></td><td class=num>35</td><td>Decides what you can catch</td></tr>
+</tbody></table></div>
+
+
+
+
+<h2 id="calculator">Calculator</h2>
+<form class=calc onsubmit="return false"><label>Level now <input type=number min=1 max=99 value=1 data-from></label><label>Experience now (optional) <input type=number min=0 data-xp></label><label>Goal level <input type=number min=2 max=99 value=20 data-to></label><output></output></form>
+<div class=scroll><table class=sort data-calc><thead><tr><th>Item</th><th>Level</th><th>Xp each</th><th>How many</th></tr></thead><tbody>
+<tr><td><a class=item href="../items/raw_perch.html"><img class=ico src="../img/items/raw_perch.png" alt="" width=24 height=24 loading=lazy>Raw perch</a></td><td class=num>1</td><td data-v="10">10</td><td><span data-need></span></td></tr>
+<tr><td><a class=item href="../items/raw_bream.html"><img class=ico src="../img/items/raw_bream.png" alt="" width=24 height=24 loading=lazy>Raw bream</a></td><td class=num>7</td><td data-v="25">25</td><td><span data-need></span></td></tr>
+<tr><td><a class=item href="../items/raw_trout.html"><img class=ico src="../img/items/raw_trout.png" alt="" width=24 height=24 loading=lazy>Raw trout</a></td><td class=num>15</td><td data-v="50">50</td><td><span data-need></span></td></tr>
+<tr><td><a class=item href="../items/raw_sturgeon.html"><img class=ico src="../img/items/raw_sturgeon.png" alt="" width=24 height=24 loading=lazy>Raw sturgeon</a></td><td class=num>35</td><td data-v="90">90</td><td><span data-need></span></td></tr>
+<tr><td><a class=item href="../items/raw_cinderfin.html"><img class=ico src="../img/items/raw_cinderfin.png" alt="" width=24 height=24 loading=lazy>Raw cinderfin</a></td><td class=num>65</td><td data-v="105">105</td><td><span data-need></span></td></tr>
+</tbody></table></div>
+
+
+<h2 id="quests">Quests that reward it</h2>
+<div class=scroll><table class=sort><thead><tr><th>Quest</th><th>Xp</th></tr></thead><tbody>
+<tr><td><a href="../quests/something_fishy.html">Something Fishy</a></td><td class=num>1,100</td></tr>
+<tr><td><a href="../quests/smugglers_tide.html">The Smugglers&#39; Tide</a></td><td class=num>3,000</td></tr>
+<tr><td><a href="../quests/blackmaws_tide.html">Blackmaw&#39;s Tide</a></td><td class=num>1,200</td></tr>
+</tbody></table></div>
+
+
+</main>
+<footer><div class="wrap">
+<p>Built from the game's own data, version 0.0.22-alpha. <a href="https://github.com/xNifty/sentient-mmo-releases/releases/latest">Download the game</a>.</p>
+<p><button id="theme" type="button">Switch theme</button></p>
+</div></footer>
+<script src="../wiki.js"></script>
+</body>
+</html>

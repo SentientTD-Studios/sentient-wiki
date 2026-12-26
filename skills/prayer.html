@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prayer - Sentient Wiki</title>
+<meta name="description" content="Prayer is trained by burying bones. Prayers strengthen you in a fight, and the best of them stop a whole kind of attack.">
+<link rel="icon" href="../img/items/iron_sword.png">
+<link rel="stylesheet" href="../wiki.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Sentient <span>Wiki</span></a>
+<form class="search" role="search" onsubmit="return false"><input id="q" type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off"><ul id="hits" hidden></ul></form>
+<nav aria-label="Main"><a href="../items/index.html">Items</a><a href="../equipment.html">Equipment</a><a href="../npcs/index.html">Monsters</a><a href="../quests/index.html">Quests</a><a href="../skills/index.html" class=on>Skills</a><a href="../places/index.html">Places</a><a href="../shops/index.html">Shops</a><a href="../map.html">Map</a><a href="../guides/index.html">Guides</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<h1><img src="../img/skills/prayer.svg" alt="" width=36 height=36> Prayer</h1>
+<p class=lead>Prayer is trained by burying bones. Prayers strengthen you in a fight, and the best of them stop a whole kind of attack.</p>
+<h2 id="prayers">Prayers</h2>
+<p>Your prayer points are your Prayer level. They drain while prayers are on; pray at any altar to refill them. One Defence, one Strength, one Attack and one protection prayer can be on at a time.</p>
+<div class=scroll><table class=sort><thead><tr><th>Prayer</th><th>Level</th><th>Effect</th><th>A point lasts</th></tr></thead><tbody>
+<tr><td><b>Thick Skin</b></td><td class=num>1</td><td>Defence +5%</td><td data-v="60">36 s</td></tr>
+<tr><td><b>Burst of Strength</b></td><td class=num>4</td><td>Strength +5%</td><td data-v="60">36 s</td></tr>
+<tr><td><b>Clarity of Thought</b></td><td class=num>7</td><td>Attack +5%</td><td data-v="60">36 s</td></tr>
+<tr><td><b>Rock Skin</b></td><td class=num>10</td><td>Defence +10%</td><td data-v="10">6 s</td></tr>
+<tr><td><b>Superhuman Strength</b></td><td class=num>13</td><td>Strength +10%</td><td data-v="10">6 s</td></tr>
+<tr><td><b>Improved Reflexes</b></td><td class=num>16</td><td>Attack +10%</td><td data-v="10">6 s</td></tr>
+<tr><td><b>Rapid Heal</b></td><td class=num>22</td><td>Hitpoints come back twice as fast</td><td data-v="30">18 s</td></tr>
+<tr><td><b>Protect Item</b></td><td class=num>25</td><td>Keep one more item when you die</td><td data-v="30">18 s</td></tr>
+<tr><td><b>Steel Skin</b></td><td class=num>28</td><td>Defence +15%</td><td data-v="5">3 s</td></tr>
+<tr><td><b>Ultimate Strength</b></td><td class=num>31</td><td>Strength +15%</td><td data-v="5">3 s</td></tr>
+<tr><td><b>Incredible Reflexes</b></td><td class=num>34</td><td>Attack +15%</td><td data-v="5">3 s</td></tr>
+<tr><td><b>Protect from Missiles</b></td><td class=num>40</td><td>Enemies&#39; ranged attacks can&#39;t hurt you</td><td data-v="5">3 s</td></tr>
+<tr><td><b>Protect from Melee</b></td><td class=num>43</td><td>Enemies&#39; melee attacks can&#39;t hurt you</td><td data-v="5">3 s</td></tr>
+</tbody></table></div>
+
+
+
+
+<h2 id="bones">Bones</h2>
+<p>Click bones in your pack to bury them.</p>
+<div class=scroll><table class=sort><thead><tr><th>Bones</th><th>Xp</th></tr></thead><tbody>
+<tr><td><a class=item href="../items/bones.html"><img class=ico src="../img/items/bones.png" alt="" width=24 height=24 loading=lazy>Bones</a></td><td class=num>5</td></tr>
+<tr><td><a class=item href="../items/big_bones.html"><img class=ico src="../img/items/big_bones.png" alt="" width=24 height=24 loading=lazy>Big bones</a></td><td class=num>15</td></tr>
+<tr><td><a class=item href="../items/frost_troll_bones.html"><img class=ico src="../img/items/frost_troll_bones.png" alt="" width=24 height=24 loading=lazy>Frost Troll Bones</a></td><td class=num>15</td></tr>
+<tr><td><a class=item href="../items/dragon_bones.html"><img class=ico src="../img/items/dragon_bones.png" alt="" width=24 height=24 loading=lazy>Dragon Bones</a></td><td class=num>72</td></tr>
+</tbody></table></div>
+
+
+
+<h2 id="calculator">Calculator</h2>
+<form class=calc onsubmit="return false"><label>Level now <input type=number min=1 max=99 value=1 data-from></label><label>Experience now (optional) <input type=number min=0 data-xp></label><label>Goal level <input type=number min=2 max=99 value=20 data-to></label><output></output></form>
+<div class=scroll><table class=sort data-calc><thead><tr><th>Item</th><th>Level</th><th>Xp each</th><th>How many</th></tr></thead><tbody>
+<tr><td><a class=item href="../items/bones.html"><img class=ico src="../img/items/bones.png" alt="" width=24 height=24 loading=lazy>Bones</a></td><td class=num>1</td><td data-v="5">5</td><td><span data-need></span></td></tr>
+<tr><td><a class=item href="../items/big_bones.html"><img class=ico src="../img/items/big_bones.png" alt="" width=24 height=24 loading=lazy>Big bones</a></td><td class=num>1</td><td data-v="15">15</td><td><span data-need></span></td></tr>
+<tr><td><a class=item href="../items/frost_troll_bones.html"><img class=ico src="../img/items/frost_troll_bones.png" alt="" width=24 height=24 loading=lazy>Frost Troll Bones</a></td><td class=num>1</td><td data-v="15">15</td><td><span data-need></span></td></tr>
+<tr><td><a class=item href="../items/dragon_bones.html"><img class=ico src="../img/items/dragon_bones.png" alt="" width=24 height=24 loading=lazy>Dragon Bones</a></td><td class=num>1</td><td data-v="72">72</td><td><span data-need></span></td></tr>
+</tbody></table></div>
+
+
+<h2 id="quests">Quests that reward it</h2>
+<div class=scroll><table class=sort><thead><tr><th>Quest</th><th>Xp</th></tr></thead><tbody>
+<tr><td><a href="../quests/laid_to_rest.html">Laid to Rest</a></td><td class=num>300</td></tr>
+<tr><td><a href="../quests/crypt_of_kings.html">The Crypt of Kings</a></td><td class=num>6,000</td></tr>
+<tr><td><a href="../quests/the_undying_king.html">The Undying King</a></td><td class=num>4,000</td></tr>
+<tr><td><a href="../quests/ashes_to_ashes.html">Ashes to Ashes</a></td><td class=num>12,000</td></tr>
+</tbody></table></div>
+
+
+</main>
+<footer><div class="wrap">
+<p>Built from the game's own data, version 0.0.22-alpha. <a href="https://github.com/xNifty/sentient-mmo-releases/releases/latest">Download the game</a>.</p>
+<p><button id="theme" type="button">Switch theme</button></p>
+</div></footer>
+<script src="../wiki.js"></script>
+</body>
+</html>

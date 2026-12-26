@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Combat - Sentient Wiki</title>
+<meta name="description" content="How hits are worked out, what the stances do, and what happens when you die.">
+<link rel="icon" href="../img/items/iron_sword.png">
+<link rel="stylesheet" href="../wiki.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Sentient <span>Wiki</span></a>
+<form class="search" role="search" onsubmit="return false"><input id="q" type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off"><ul id="hits" hidden></ul></form>
+<nav aria-label="Main"><a href="../items/index.html">Items</a><a href="../equipment.html">Equipment</a><a href="../npcs/index.html">Monsters</a><a href="../quests/index.html">Quests</a><a href="../skills/index.html">Skills</a><a href="../places/index.html">Places</a><a href="../shops/index.html">Shops</a><a href="../map.html">Map</a><a href="../guides/index.html" class=on>Guides</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<h1>Combat</h1>
+<p class=lead>How hits are worked out, what the stances do, and what happens when you die.</p>
+<h2 id="basics">The basics</h2>
+<p>Click an enemy to attack it. Its level is green if it's weaker than you, yellow if you're about even, and red if it's stronger. Everything happens in ticks of 0.6 seconds: a weapon with a speed of 4 swings every 2.4 seconds.</p>
+<ul>
+<li>Most melee weapons reach the four tiles beside you, never diagonally. The <a class=item href="../items/chain_whip.html"><img class=ico src="../img/items/chain_whip.png" alt="" width=24 height=24 loading=lazy>Chain Whip</a> and the <a class=item href="../items/old_spear.html"><img class=ico src="../img/items/old_spear.png" alt="" width=24 height=24 loading=lazy>Old Spear</a> reach two tiles, in any direction.</li>
+<li>Outside multi-combat only one enemy fights you at a time.</li>
+<li>Aggressive enemies lose interest once you've stayed within 10 tiles of one spot for 10 minutes.</li>
+<li>You're safe inside town buildings: monsters don't follow you in or attack you there. Only a clue scroll's guardian will.</li>
+</ul>
+<h2 id="stances">Stances</h2>
+<p>Your stance picks which skill your damage trains, and gives a bonus while you fight.</p>
+<table>
+<thead><tr><th>Weapon</th><th>Stance</th><th>Trains</th><th>Also</th></tr></thead>
+<tbody>
+<tr><td>Melee</td><td>Accurate</td><td><a class=skill href="../skills/attack.html"><img class=ico src="../img/skills/attack.svg" alt="" width=20 height=20>Attack</a></td><td>+3 Attack</td></tr>
+<tr><td>Melee</td><td>Aggressive</td><td><a class=skill href="../skills/strength.html"><img class=ico src="../img/skills/strength.svg" alt="" width=20 height=20>Strength</a></td><td>+3 Strength</td></tr>
+<tr><td>Melee</td><td>Defensive</td><td><a class=skill href="../skills/defence.html"><img class=ico src="../img/skills/defence.svg" alt="" width=20 height=20>Defence</a></td><td>+3 Defence</td></tr>
+<tr><td>Ranged or magic</td><td>Accurate</td><td><a class=skill href="../skills/ranged.html"><img class=ico src="../img/skills/ranged.svg" alt="" width=20 height=20>Ranged</a> or <a class=skill href="../skills/magic.html"><img class=ico src="../img/skills/magic.svg" alt="" width=20 height=20>Magic</a></td><td>+3 Ranged or Magic</td></tr>
+<tr><td>Ranged or magic</td><td>Rapid</td><td><a class=skill href="../skills/ranged.html"><img class=ico src="../img/skills/ranged.svg" alt="" width=20 height=20>Ranged</a> or <a class=skill href="../skills/magic.html"><img class=ico src="../img/skills/magic.svg" alt="" width=20 height=20>Magic</a></td><td>One tick faster</td></tr>
+<tr><td>Ranged or magic</td><td>Longrange</td><td>Shared with <a class=skill href="../skills/defence.html"><img class=ico src="../img/skills/defence.svg" alt="" width=20 height=20>Defence</a></td><td>+3 Defence and 2 tiles further</td></tr>
+</tbody>
+</table>
+<p>Weapon damage gives 4 experience a point, and <a class=skill href="../skills/hitpoints.html"><img class=ico src="../img/skills/hitpoints.svg" alt="" width=20 height=20>Hitpoints</a> gets a third of that on top. Spells work differently: see <a class=skill href="../skills/magic.html"><img class=ico src="../img/skills/magic.svg" alt="" width=20 height=20>Magic</a>.</p>
+<h2 id="formulas">The formulas</h2>
+<ul>
+<li><b>Effective level</b> = your level, with any prayer bonus, + 8, + 3 if the stance gives that bonus.</li>
+<li><b>Attack roll</b> = effective level &times; (accuracy + 20). <b>Defence roll</b> = effective Defence &times; (armour + 20).</li>
+<li><b>Chance to hit</b>, if the attack roll is higher: 1 &minus; (defence roll + 2) &divide; (2 &times; (attack roll + 1)). Otherwise: attack roll &divide; (2 &times; (defence roll + 1)).</li>
+<li><b>Max hit</b> = effective Strength (or Ranged, or Magic for a staff's own bolts) &times; (power + 20) &divide; 192, rounded to the nearest whole number.</li>
+<li><b>Combat level</b> = (Defence + Hitpoints + half of Prayer) &divide; 4, plus 0.325 &times; the best of Attack + Strength, 1.5 &times; Ranged or 1.5 &times; Magic.</li>
+</ul>
+<p>A blow of yours that lands always does at least 1, so a 0 means you missed.</p>
+<h2 id="gear">Choosing gear</h2>
+<ul>
+<li><b>Metal helms, bodies and legs are clumsy to shoot or cast in.</b> Worn together they take accuracy from Ranged and Magic, but not from melee: from -2 for a bronze set to -10 for obsidian. The Ranged/Magic accuracy column on the <a href="../equipment.html">equipment page</a> shows it. Leather, robes and shields take none.</li>
+<li>Archers' leather and mages' robes add their accuracy only when you fight that way. Their armour always counts.</li>
+<li>Gear never raises your hitpoints. Only the <a class=skill href="../skills/hitpoints.html"><img class=ico src="../img/skills/hitpoints.svg" alt="" width=20 height=20>Hitpoints</a> level does.</li>
+<li>Two-handed weapons, bows and most staves among them, leave no hand for a shield.</li>
+</ul>
+<h2 id="ranged">Bows and arrows</h2>
+<p>Bows fire arrows from your pack, the strongest first. One in 3 breaks; the rest land under your target for you to pick up.</p>
+<h2 id="healing">Staying alive</h2>
+<ul>
+<li>Food takes 1.8 s to eat and delays your next attack.</li>
+<li>Potions have their own timer of 1.8 s and don't delay attacks.</li>
+<li>You get back 1 hitpoint every 60 s without food.</li>
+<li>Protect from Melee and Protect from Missiles stop those attacks completely; Missiles covers everything from a distance, spells included. A boss's marked tiles still hurt, so move.</li>
+</ul>
+<h2 id="loot">Loot</h2>
+<p>Drops go to whoever did the most damage. Only they see them for the first minute, then anyone can take them, and they vanish after three. When a boss drops several of something that doesn't stack, it comes as a bank note: put it in your bank to get the items.</p>
+<h2 id="death">Dying</h2>
+<ul>
+<li>You wake up where new players start, at full health.</li>
+<li>You keep your 3 most valuable items, worn or carried, or 4 with the Protect Item prayer. Stacks, like coins and runes, are never kept this way.</li>
+<li>Items that can't be traded are always kept, and don't count towards the 3.</li>
+<li>Everything else drops where you died. Only you can see it for 5 minutes, then anyone can, and it's gone after 10.</li>
+<li>Die in a dungeon that's your own copy and your things wait outside its entrance.</li>
+</ul>
+</main>
+<footer><div class="wrap">
+<p>Built from the game's own data, version 0.0.22-alpha. <a href="https://github.com/xNifty/sentient-mmo-releases/releases/latest">Download the game</a>.</p>
+<p><button id="theme" type="button">Switch theme</button></p>
+</div></footer>
+<script src="../wiki.js"></script>
+</body>
+</html>

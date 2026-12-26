@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Controls - Sentient Wiki</title>
+<meta name="description" content="Mouse, keys and what each part of the screen does. Most keys can be changed in Settings, under Controls.">
+<link rel="icon" href="../img/items/iron_sword.png">
+<link rel="stylesheet" href="../wiki.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Sentient <span>Wiki</span></a>
+<form class="search" role="search" onsubmit="return false"><input id="q" type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off"><ul id="hits" hidden></ul></form>
+<nav aria-label="Main"><a href="../items/index.html">Items</a><a href="../equipment.html">Equipment</a><a href="../npcs/index.html">Monsters</a><a href="../quests/index.html">Quests</a><a href="../skills/index.html">Skills</a><a href="../places/index.html">Places</a><a href="../shops/index.html">Shops</a><a href="../map.html">Map</a><a href="../guides/index.html" class=on>Guides</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<h1>Controls</h1>
+<p class=lead>Mouse, keys and what each part of the screen does. Most keys can be changed in Settings, under Controls.</p>
+<h2 id="mouse">Mouse</h2>
+<table>
+<thead><tr><th>Do this</th><th>For this</th></tr></thead>
+<tbody>
+<tr><td>Left click</td><td>The first option for what's under the mouse, shown at the top left: attack, take, chop, talk or walk</td></tr>
+<tr><td>Right click</td><td>Every option for what's there, including Examine</td></tr>
+<tr><td>Shift-click an item in your pack</td><td>Drop it</td></tr>
+<tr><td>Mouse wheel</td><td>Zoom</td></tr>
+<tr><td>Drag with the right or middle button</td><td>Turn and tilt the camera</td></tr>
+<tr><td>Click the minimap</td><td>Walk there</td></tr>
+</tbody>
+</table>
+<h2 id="keys">Keys</h2>
+<table>
+<thead><tr><th>Key</th><th>Opens</th></tr></thead>
+<tbody>
+<tr><td>WASD or arrows</td><td>Turn and tilt the camera</td></tr>
+<tr><td>F1</td><td>Combat</td></tr>
+<tr><td>F2</td><td>Skills</td></tr>
+<tr><td>F3</td><td>Quests</td></tr>
+<tr><td>F4</td><td>Pack</td></tr>
+<tr><td>E</td><td>Equipment</td></tr>
+<tr><td>F5</td><td>Prayer</td></tr>
+<tr><td>F6</td><td>Titles</td></tr>
+<tr><td>F7 and F8</td><td>Friends and Ignore</td></tr>
+<tr><td>F9</td><td>Magic</td></tr>
+<tr><td>F10</td><td>Emotes</td></tr>
+<tr><td>Enter</td><td>Chat</td></tr>
+<tr><td>Esc</td><td>Close a window, put down a selected item, or open Settings</td></tr>
+<tr><td>Ctrl or Cmd with + and -</td><td>Make the interface bigger or smaller (0 puts it back)</td></tr>
+</tbody>
+</table>
+<h2 id="use">Using one thing on another</h2>
+<p>Click a material such as a log or raw meat, or right-click any item and pick Use, and it's outlined in white. (Clicking food, potions, bones, gear or a clue scroll eats, drinks, buries, wears or reads it instead.) Then click another item, or something in the world such as a furnace, to use it there. That's how most things are made.</p>
+<h2 id="orbs">The orbs by the minimap</h2>
+<p>They show your hitpoints, prayer points and run energy. Click the run energy orb to switch between running and walking.</p>
+<h2 id="minimap">Marks on the minimap</h2>
+<ul>
+<li><b>Yellow dots</b> are monsters and townspeople, <b>white</b> are players, and <b>red</b> are items on the ground.</li>
+<li><b>Pale blue rings</b> are fishing spots.</li>
+<li>A coin with <b>$</b> is a bank. One with <b>!</b> is somebody with a quest for you, and <b>?</b> somebody to go back to for a quest you're on.</li>
+</ul>
+</main>
+<footer><div class="wrap">
+<p>Built from the game's own data, version 0.0.22-alpha. <a href="https://github.com/xNifty/sentient-mmo-releases/releases/latest">Download the game</a>.</p>
+<p><button id="theme" type="button">Switch theme</button></p>
+</div></footer>
+<script src="../wiki.js"></script>
+</body>
+</html>
